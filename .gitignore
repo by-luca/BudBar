@@ -1,0 +1,14 @@
+# Build outputs
+dist/
+*.zip
+*.dmg
+*.iconset/
+
+# Local workspace / personal context notes
+PROJECT_CONTEXT.md
+
+# macOS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
